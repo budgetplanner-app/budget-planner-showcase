@@ -1,0 +1,187 @@
+﻿<svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 768 743"
+      width="768"
+      height="743"
+      role="img"
+      aria-label="Budget Planner"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      
+    >
+      <defs>
+        <linearGradient id="pig-pink" x2="0" y2="1">
+          <stop stop-color="#ffcdd8" />
+          <stop offset="1" stop-color="#fdc7d3" />
+        </linearGradient>
+
+        <linearGradient id="pig-ear" x2=".7" y2=".8">
+          <stop stop-color="#fbaabc" />
+          <stop offset=".54" stop-color="#ffc3d0" />
+          <stop offset="1" stop-color="#ffccd7" />
+        </linearGradient>
+
+        <linearGradient id="pig-shade" x2=".9" y2=".35">
+          <stop stop-color="#ffc0cd" />
+          <stop offset="1" stop-color="#ffafc2" />
+        </linearGradient>
+
+        <linearGradient id="pig-gold" x1=".3" x2=".55" y2="1">
+          <stop stop-color="#ffdc88" />
+          <stop offset="1" stop-color="#ffb332" />
+        </linearGradient>
+
+        <linearGradient id="pig-rim" x2=".65" y2=".7">
+          <stop stop-color="#fff1ca" />
+          <stop offset="1" stop-color="#ffd478" stop-opacity="0" />
+        </linearGradient>
+
+        <linearGradient id="pig-smile" x1=".2" y1="1" x2=".9" y2="0">
+          <stop stop-color="#85385e" />
+          <stop offset="1" stop-color="#ed819f" />
+        </linearGradient>
+
+        <filter id="pig-soft" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="3" />
+        </filter>
+      </defs>
+
+      
+      <ellipse cx="388" cy="673" rx="285" ry="30" fill="#f9d4df" />
+
+      
+      <path
+        d="M654 413C699 425 741 396 733 355C729 331 704 319 684 332C659 348 676 383 691 369"
+        fill="#ffdae2"
+        stroke="#82365b"
+        stroke-width="22"
+      />
+
+      
+      <circle cx="389" cy="142" r="111" fill="#e99a20" />
+      <circle cx="389" cy="142" r="99" fill="url(#pig-gold)" />
+      <circle
+        cx="389"
+        cy="142"
+        r="88"
+        fill="none"
+        stroke="url(#pig-rim)"
+        stroke-width="13"
+      />
+
+      <path
+        d="M319 93Q341 54 389 53"
+        fill="none"
+        stroke="#fff1c4"
+        stroke-width="15"
+        opacity=".8"
+      />
+
+      
+      <g
+        fill="none"
+        stroke="#85385e"
+        stroke-width="15"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M389 83V190" />
+        <path d="M359 117L419 99" />
+        <path d="M359 143L419 125" />
+        <path d="M389 190Q425 184 434 157" />
+      </g>
+
+      
+      <path
+        d="M135 353Q151 312 176 287C151 176 190 145 289 224C340 209 449 197 523 232C600 266 652 335 659 416C666 493 626 565 576 602L555 654Q548 675 522 675H489Q464 675 457 655L450 627Q400 643 349 627L338 654Q332 675 309 675H270Q240 675 232 653L218 607Q158 581 134 517C76 522 42 488 42 437C42 383 75 342 135 353Z"
+        fill="url(#pig-pink)"
+      />
+
+      
+      <path
+        d="M177 291C148 179 192 144 290 225L287 278Z"
+        fill="url(#pig-ear)"
+      />
+
+      
+      <g filter="url(#pig-soft)">
+        <path
+          d="M185 219Q186 165 276 229Q213 179 185 219"
+          fill="#ffe0e8"
+        />
+        <path
+          d="M137 503Q171 478 182 464Q174 529 241 590L226 619Q163 591 137 503"
+          fill="#fba9bc"
+          opacity=".55"
+        />
+        <path
+          d="M283 669C319 631 317 590 346 590C519 594 601 504 653 416Q676 517 572 605L543 670L473 674L446 625L346 631L322 671Z"
+          fill="url(#pig-shade)"
+          opacity=".8"
+        />
+        <path
+          d="M568 519Q537 594 506 668L546 665L575 598Q636 554 652 429Z"
+          fill="#ffa6ba"
+          opacity=".35"
+        />
+      </g>
+
+      
+      <path
+        d="M135 353Q151 312 176 287C151 176 190 145 289 224C340 209 449 197 523 232C600 266 652 335 659 416C666 493 626 565 576 602L555 654Q548 675 522 675H489Q464 675 457 655L450 627Q400 643 349 627L338 654Q332 675 309 675H270Q240 675 232 653L218 607Q158 581 134 517"
+        fill="none"
+        stroke="#80365a"
+        stroke-width="23"
+      />
+
+      
+      <path
+        d="M134 517C76 522 42 488 42 437C42 383 75 342 135 353"
+        fill="none"
+        stroke="#80365a"
+        stroke-width="23"
+      />
+
+      
+      <ellipse cx="81" cy="432" rx="9" ry="20" fill="#85385e" />
+      <ellipse cx="119" cy="432" rx="9" ry="20" fill="#85385e" />
+
+      
+      <ellipse cx="283" cy="355" rx="14" ry="21" fill="#482344" />
+
+      
+      <path
+        d="M146 479Q162 493 176 470"
+        fill="none"
+        stroke="url(#pig-smile)"
+        stroke-width="12"
+      />
+
+      
+      <path
+        d="M484 318C502 295 571 324 578 365C582 388 565 392 545 375C518 349 465 349 484 318Z"
+        fill="#fffefc"
+      />
+
+      
+      <path
+        d="M307 263Q389 250 472 265"
+        fill="none"
+        stroke="#80365a"
+        stroke-width="15"
+      />
+
+      
+      <path
+        d="M550 48L570 17"
+        fill="none"
+        stroke="#df6096"
+        stroke-width="17"
+      />
+      <path
+        d="M580 75L610 57"
+        fill="none"
+        stroke="#df6096"
+        stroke-width="17"
+      />
+    </svg>
