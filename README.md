@@ -1,14 +1,21 @@
- <div align="center">
 
-<img src="favicon.svg" width="100" alt="Budget Planner Logo">
+<div align="center">
 
-# Budget Planner
+  <img src="./favicon.svg" width="100" alt="Budget Planner Logo" />
 
-**Track your spending. Manage your budget. Build better financial habits.**
+  # Budget Planner
 
-A personal finance management web application.
+  **Track your spending. Plan your budget. Build better financial habits.**
 
-[🌐 Live Application](https://budget.budgetplanner-app.workers.dev/)
+  A modern personal finance management web application.
+
+  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+  ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+  ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+  [![Live Application](https://img.shields.io/badge/Visit_Live_Application-E78BAE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://budget.budgetplanner-app.workers.dev/)
 
 </div>
 
@@ -16,71 +23,126 @@ A personal finance management web application.
 
 ## About the Project
 
-Budget Planner helps users manage their personal finances, track income and expenses, set spending limits, and understand their financial habits through interactive charts.
+Budget Planner is a personal finance management application designed to help users track their income, manage expenses, set monthly budgets, and understand their financial habits through interactive visualizations.
 
-## Features
+The application combines a clean and intuitive interface with user authentication and cloud-based financial data storage, allowing users to access their personal accounts from different devices.
 
-- Personal dashboard and financial overview
-- Income and expense management
-- Monthly and category-based budgets
-- Budget limit warnings
-- Financial analytics and interactive charts
-- User registration and login
-- Email verification and password recovery
-- Individual user data storage
-- Currency and profile customization
+## Key Features
+
+| Feature | Description |
+|---|---|
+| Dashboard | View your overall financial status at a glance. |
+| Transactions | Add, edit, delete, and track income and expenses. |
+| Budget Management | Set monthly budgets and monitor spending. |
+| Financial Analytics | Explore financial data through interactive charts. |
+| Personalization | Customize account settings and currency preferences. |
+| User Authentication | Create an account, sign in, and sign out. |
+| Email Verification | Verify new accounts through email confirmation. |
+| Password Recovery | Reset forgotten passwords through email. |
+| Cloud Storage | Access personal financial data across devices. |
+| Data Privacy | Restrict financial data access to its account owner. |
 
 ## Application Screenshots
 
 ### Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+A complete overview of income, expenses, balance, and spending habits.
 
-### Transactions
+<img src="./screenshots/dashboard.png" width="100%" alt="Dashboard" />
 
-![Transactions](screenshots/transactions.png)
+### Transactions & Budget Management
 
-### Budgets
+Track daily transactions, set spending limits, and monitor budget alerts.
 
-![Budgets](screenshots/budgets.png)
+<table>
+  <tr>
+    <td align="center"><b>Transactions</b></td>
+    <td align="center"><b>Budgets</b></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/transactions.png" width="100%" /></td>
+    <td><img src="./screenshots/budgets.png" width="100%" /></td>
+  </tr>
+</table>
 
-### Analytics
+### Analytics & Authentication
 
-![Analytics](screenshots/analytics.png)
+Explore financial insights and access your personal account.
 
-### Account Registration
+<table>
+  <tr>
+    <td align="center"><b>Financial Analytics</b></td>
+    <td align="center"><b>Account Registration</b></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/analytics.png" width="100%" /></td>
+    <td><img src="./screenshots/signup.png" width="100%" /></td>
+  </tr>
+</table>
 
-![Registration](screenshots/signup.png)
+---
 
-## Technologies
+## Technology Stack
 
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?logo=cloudflare&logoColor=white)
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript |
+| Styling | Tailwind CSS |
+| Routing | TanStack Router |
+| Application Framework | TanStack Start |
+| Data Visualization | Recharts |
+| Database | PostgreSQL, Supabase |
+| Authentication | Supabase Auth |
+| Data Security | PostgreSQL Row-Level Security |
+| Email Service | Brevo SMTP |
+| Hosting | Cloudflare Workers |
+| Build Tool | Vite |
+| Version Control | Git, GitHub |
 
-- TanStack Start & Router
-- Recharts
-- PostgreSQL
-- Brevo SMTP
+## Application Architecture
 
-## Developers
+```mermaid
+flowchart TD
+    A[User] --> B[React Web Application]
+    B --> C[Supabase Authentication]
+    B --> D[Supabase Database]
+    C --> E[Brevo Email Service]
+    D --> F[Row-Level Security]
+    G[Cloudflare Workers] --> B
+```
 
-Developed collaboratively by:
+## Live Application
 
-- [Ecenaz Akbulut](https://github.com/ecenazakbulutt)
-- [Hümeyra Asar](https://github.com/humeyraasar)
+Access Budget Planner directly from your browser:
+
+**https://budget.budgetplanner-app.workers.dev/**
+
+No installation is required to use the live application.
 
 ## Source Code
 
-This repository serves as a public project showcase.
-The application source code is maintained in a separate private repository.
+This repository serves as the official public showcase of Budget Planner, presenting its features, user interface, technology stack, and application architecture.
+
+The application source code is maintained in a separate private repository managed collaboratively by both developers.
+
+## Developers
+
+<div align="center">
+
+| Ecenaz Akbulut | Hümeyra Asar |
+|:---:|:---:|
+| <img src="https://github.com/ecenazakbulutt.png" width="90" /> | <img src="https://github.com/humeyraasar.png" width="90" /> |
+| [@ecenazakbulutt](https://github.com/ecenazakbulutt) | [@humeyraasar](https://github.com/humeyraasar) |
+| Co-developer | Co-developer |
+
+</div>
 
 ---
 
 <div align="center">
 
-Made with 🩷 by Ecenaz & Hümeyra
+Developed by Ecenaz Akbulut & Hümeyra Asar.
+
+**Budget Planner · 2026**
 
 </div>
