@@ -146,3 +146,4 @@ Developed by Ecenaz Akbulut & Hümeyra Asar.
 **Budget Planner · 2026**
 
 </div>
+<!-- Project maintained by Ecenaz Akbulut and Hümeyra Asar -->
